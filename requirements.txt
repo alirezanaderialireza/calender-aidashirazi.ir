@@ -1,0 +1,5 @@
+Flask
+Flask-Cors
+jdatetime
+python-dateutil
+gunicorn
